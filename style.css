@@ -17,3 +17,5 @@ ul { padding-left: 1.25rem; }
 .summary { border-left: 3px solid var(--link); padding: .25rem 0 .25rem 1rem; margin: 1.5rem 0; }
 a { color: var(--link); }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+.store { display: inline-block; padding: .55rem 1.1rem; border-radius: .5rem; background: var(--fg);
+  color: var(--bg); text-decoration: none; font-weight: 600; }

@@ -11,7 +11,7 @@ The small public website for **Infinite Fracture** (iOS), served by GitHub Pages
 
 `style.css` is shared by all three pages. Plain HTML, no build step.
 
-The policy describes the game's player ID, gameplay data, bug reports and gifts. Its facts (what is
+The policy describes the game's player ID, gameplay data, bug reports, and gifts. Its facts (what is
 collected, the 12-month retention, the first-launch notice, Delete my data) come from the game repo's
 `docs/analytics.md`, `docs/bug-report.md` and `docs/gifts.md`. Change both together, and update the
 "Last updated" date.
